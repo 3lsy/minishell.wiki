@@ -1,4 +1,5 @@
-Welcome to the minishell wiki!
+Welcome to the minishell wiki! 🌟
+
 Here we document every useful information that helps with the development of the project.
 
 For example:

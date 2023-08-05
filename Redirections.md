@@ -1,6 +1,6 @@
 ## Redirections
 
-In one single command it is only possible to have from **ZERO** to **TWO** redirections.
+In one single command it is only possible to have from **ZERO** to **N** redirections.
 
 | Redirection Symbol | Description                                                    |
 |--------------------|----------------------------------------------------------------|

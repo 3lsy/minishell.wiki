@@ -13,9 +13,9 @@ For example:
 %%{ init: { 'flowchart': { 'curve': 'stepAfter' } } }%%
 graph TB
     A((<b>>_\nminishell</b>)):::green --> B[docs]
+    A --> D[<b>libft</b>]:::blue
     A --> C[<b>include</b>]:::blue
     A --> E[<i>Makefile</i>]:::white
-    A --> D[<b>libft</b>]:::blue
     A --> F[<b>src</b>]:::blue
     B --> G[<i>en.subject.pdf</i>]:::white
     B --> H[<i>README.md</i>]:::white

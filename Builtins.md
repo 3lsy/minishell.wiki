@@ -12,3 +12,8 @@
 - name
     - Consisting solely of letters, numbers, and underscores, and beginning with a letter or underscore. 
       Names are used as shell variable.
+
+## Unset
+- name
+    - Consisting solely of letters, numbers, and underscores, and beginning with a letter or underscore. 
+      Names are used as shell variable.

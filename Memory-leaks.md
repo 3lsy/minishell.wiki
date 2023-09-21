@@ -7,7 +7,7 @@
 > Any implementation of curses must not free the memory associated with a screen, since (even after calling endwin()), it must be available for use in the next call to refresh(). There are also chunks of memory held for performance reasons. That makes it hard to analyze curses applications for memory leaks. To work around this, build a debugging version of the ncurses library which frees those chunks which it can, and provides the [exit_curses()](https://invisible-island.net/ncurses/man/curs_memleaks.3x.html) function to free the remainder on exit. The ncurses utility and test programs use this feature, e.g., via the ExitProgram() macro.
 
 ## getent leak
-It is only avoidable when recompiling ncurses library with the [no-leaks](https://github.com/mirror/ncurses/blob/87c2c84cbd2332d6d94b12a1dcaf12ad1a51a938/ncurses/tinfo/entries.c#L126) --disable-leaks option:
+It is only avoidable when recompiling from source ncurses library with the [no-leaks](https://github.com/mirror/ncurses/blob/87c2c84cbd2332d6d94b12a1dcaf12ad1a51a938/ncurses/tinfo/entries.c#L126) --disable-leaks option, and only using it in a debugging environment.
 
 https://invisible-island.net/ncurses/ncurses.faq.html#config_leaks
 

@@ -16,7 +16,7 @@ In one single command it is only possible to have from **ZERO** to **N** redirec
 # Example using 'cat' command to read input from a file
 cat < input_file.txt
 
-# Example using < without a command and at the beginning of the line (only when file exits)
+# Example using < without a command and at the beginning of the line (only when file exists)
 < input_file.txt
 ```
 

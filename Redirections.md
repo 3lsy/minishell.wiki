@@ -38,11 +38,19 @@ EOF
 
 # Example using << without a command and at the beginning of the line
 << EOF
+This is line 1.
+This is line 2.
+EOF
 ```
 #### >>
 ```bash
 # Example using 'echo' command to append output to a file
 echo "This will be appended." >> output_file.txt
+
+# Example using >> without a command and at the beginning of the line
+>> output_file.txt
+ls
+output_file.txt
 ```
 
 #### < >

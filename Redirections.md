@@ -17,9 +17,7 @@ In one single command it is only possible to have from **ZERO** to **N** redirec
 cat < input_file.txt
 
 # Example using < without a command and at the beginning of the line (only when file exits)
-> output_file.txt
-ls
-output_file.txt
+< input_file.txt
 ```
 
 #### >

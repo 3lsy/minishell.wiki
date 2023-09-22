@@ -21,6 +21,11 @@ cat < input_file.txt
 ```bash
 # Example using 'echo' command to write output to a file
 echo "Hello, World!" > output_file.txt
+
+# Example using > without a command and at the beginning of the line
+> output_file.txt
+ls
+output_file.txt
 ```
 
 #### <<
@@ -30,6 +35,9 @@ cat << EOF
 This is line 1.
 This is line 2.
 EOF
+
+# Example using << without a command and at the beginning of the line
+<< EOF
 ```
 #### >>
 ```bash

@@ -2,12 +2,27 @@
 
 In one single command it is only possible to have from **ZERO** to **N** redirections.
 
-| Redirection Symbol | Description                                                    |
-|--------------------|----------------------------------------------------------------|
-| `<`                | Redirects input.                                               |
-| `>`                | Redirects output.                                              |
-| `<<`               | Reads input until a line containing the delimiter is seen.    |
-| `>>`               | Redirects output in append mode.                               |
+| Redirection Symbol | Description                                                    |  |
+|--------------------|----------------------------------------------------------------|--|
+| `<`                | Redirects input.                                               | Needs the file created. |
+| `>`                | Redirects output.                                              | Creates the file. |
+| `<<`               | Reads input until a line containing the delimiter is seen.     | Needs the file created. |
+| `>>`               | Redirects output in append mode.                               | Creates the file. |
+
+## Multiple redirections
+If a simple command has multiple redirections, extract blindly EVERY redirection with it's respective filename. The rest is your command.
+### Example
+```bash
+$ > hello this thing >> another is confusing << yes
+# This will result in
+## Redirections: (redirection, filename)
+[(>, hello), (>>, another), (<<, yes)]
+## Command
+[this, thing, is, confusing]
+```
+
+! To confirm
+If there are multiple redirections, only the last one will redirects it seems.
 
 ### Examples
 
